@@ -1,0 +1,94 @@
+.selection-page {
+  min-height: 100vh;
+  padding: 40px 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.selection-header {
+  text-align: center;
+  color: white;
+  margin-bottom: 60px;
+}
+
+.selection-header h1 {
+  font-size: 4rem;
+  margin-bottom: 15px;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+}
+
+.selection-subtitle {
+  font-size: 1.5rem;
+  opacity: 0.9;
+}
+
+.generator-options {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 40px;
+  max-width: 1000px;
+  width: 100%;
+}
+
+.generator-card {
+  background: #f5e6d3;
+  border: 3px solid #8b6914;
+  border-radius: 20px;
+  padding: 40px;
+  text-align: center;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+}
+
+.generator-card:hover {
+  transform: translateY(-10px) scale(1.05);
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.4);
+  border-color: #d4af37;
+}
+
+.card-icon {
+  font-size: 4rem;
+  margin-bottom: 20px;
+}
+
+.generator-card h2 {
+  color: #4a148c;
+  font-size: 2rem;
+  margin-bottom: 15px;
+}
+
+.generator-card p {
+  color: #5d4037;
+  font-size: 1.1rem;
+  line-height: 1.6;
+  margin-bottom: 25px;
+}
+
+.card-features {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  justify-content: center;
+}
+
+.card-features span {
+  background: #8b6914;
+  color: white;
+  padding: 8px 16px;
+  border-radius: 20px;
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+@media (max-width: 768px) {
+  .selection-header h1 {
+    font-size: 2.5rem;
+  }
+
+  .generator-options {
+    grid-template-columns: 1fr;
+  }
+}
